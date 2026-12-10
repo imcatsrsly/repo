@@ -1,0 +1,22 @@
+Package: com.unicode10.compat
+Name: Unicode10
+Description: Modern emoji and Unicode symbols for iOS 10.
+ An EmojiPort-based tweak bringing modern emoji through Emoji 17.0 and additional Unicode symbols to iOS 10. Adds new emoji to the system keyboard and enables system-wide rendering in native and third-party apps that use compatible text rendering.
+ Requires an ARM64 device with a rootful jailbreak on iOS 10.x.
+Maintainer: imcatsrsly
+Author: imcatsrsly
+Section: Tweaks
+Depends: firmware (>= 10.0), firmware (<< 11.0), mobilesubstrate, mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm
+Version: 0.1.11
+Installed-Size: 102018
+Conflicts: com.opa334.libundirect, com.ps.emojiattributes, com.ps.emojifontmanager, com.ps.emojilibrary, com.ps.emojiport10resources, com.ps.emojiport10resources-assets16, com.ps.emojiport10resources-assets17, com.ps.emojiportwt, com.ps.flexmoji
+Homepage: https://imcatsrsly.github.io/repo/
+Icon: file:///Library/Unicode10/Icon-0.1.11.png
+Filename: debs/com.unicode10.compat_0.1.11_iphoneos-arm.deb
+Size: 64132818
+MD5sum: 138e75d70c46816944221406499d58c8
+SHA1: 79c8178262f0bd9496fb763d7862b881a862e556
+SHA256: deb0a8313e5ce6071e5c56e87175f88b4d753dd80788f01550ad4f5025b44098
+SHA512: 5ed20d483502e1a6d99f48331c66d2403dbaac874fa2843d4ec6078b4be6dfe04a2598c9b996674c5e2eaeca5f804439d5e79d9f4de61c43995a31553fc93bc3
+
