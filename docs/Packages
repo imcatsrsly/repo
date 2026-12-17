@@ -20,3 +20,21 @@ SHA1: 79c8178262f0bd9496fb763d7862b881a862e556
 SHA256: deb0a8313e5ce6071e5c56e87175f88b4d753dd80788f01550ad4f5025b44098
 SHA512: 5ed20d483502e1a6d99f48331c66d2403dbaac874fa2843d4ec6078b4be6dfe04a2598c9b996674c5e2eaeca5f804439d5e79d9f4de61c43995a31553fc93bc3
 
+Package: com.imcatsrsly.imessagent
+Name: iMessagen't
+Description: Blocks annoying iMessage activation and Apple ID verification pop-ups. Both types of alerts can be independently enabled or disabled in Settings.
+Maintainer: imcatsrsly
+Author: imcatsrsly
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 10.0), firmware (<< 11.0)
+Finish: restart
+Architecture: iphoneos-arm
+Version: 1.0.7
+Installed-Size: 204
+Filename: ./debs/com.imcatsrsly.imessagent_1.0.7_iphoneos-arm.deb
+Size: 141314
+MD5sum: 20411d83d4c614e1c9cec9ee9ca64163
+SHA1: fbe1014996334616201f0f0e43e550368fc27e31
+SHA256: 67fe7bc7ad9f4c8d88476e34172ec956cf30cee24e166c48afa0927fe3900e58
+Icon: https://imcatsrsly.github.io/repo/debs/iMessagent-1.0.7.png
+
