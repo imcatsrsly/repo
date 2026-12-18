@@ -21,20 +21,26 @@ SHA256: deb0a8313e5ce6071e5c56e87175f88b4d753dd80788f01550ad4f5025b44098
 SHA512: 5ed20d483502e1a6d99f48331c66d2403dbaac874fa2843d4ec6078b4be6dfe04a2598c9b996674c5e2eaeca5f804439d5e79d9f4de61c43995a31553fc93bc3
 
 Package: com.imcatsrsly.imessagent
-Name: iMessagen't
-Description: Blocks annoying iMessage activation and Apple ID verification pop-ups. Both types of alerts can be independently enabled or disabled in Settings.
+Name: iMessagen't+
+Description: Block annoying iMessage pop-ups and any other unwanted system alerts.
+ .
+ Open Settings → iMessagen't+, add alerts from Recent Alerts, and manage your filters using switches or Edit.
+ .
+ Note: To avoid issues with iOS, filters depend on your system language. If you change it, re-add your filters from Recent Alerts.
 Maintainer: imcatsrsly
 Author: imcatsrsly
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 10.0), firmware (<< 11.0)
+
 Finish: restart
 Architecture: iphoneos-arm
-Version: 1.0.7
-Installed-Size: 204
-Filename: ./debs/com.imcatsrsly.imessagent_1.0.7_iphoneos-arm.deb
-Size: 141314
-MD5sum: 20411d83d4c614e1c9cec9ee9ca64163
-SHA1: fbe1014996334616201f0f0e43e550368fc27e31
-SHA256: 67fe7bc7ad9f4c8d88476e34172ec956cf30cee24e166c48afa0927fe3900e58
-Icon: https://imcatsrsly.github.io/repo/debs/iMessagent-1.0.7.png
+Version: 1.0.23
+Installed-Size: 240
+Filename: debs/com.imcatsrsly.imessagent_1.0.23_iphoneos-arm.deb
+Size: 159916
+MD5sum: d8cc7be2527650c55a7e09bffa98f6a6
+SHA1: b635e85c958f2cd407e02afefe43df1b5e9123e9
+SHA256: cbb0d6db9ec864683391a57f5d33a63cfcb54a8e75ea824d32c612f450d82e9c
+Icon: https://imcatsrsly.github.io/repo/debs/iMessagent-1.0.23.png
+Depiction: https://imcatsrsly.github.io/repo/depictions/imessagent.html
 
