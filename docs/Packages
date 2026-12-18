@@ -31,7 +31,6 @@ Maintainer: imcatsrsly
 Author: imcatsrsly
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 10.0), firmware (<< 11.0)
-
 Finish: restart
 Architecture: iphoneos-arm
 Version: 1.0.23
